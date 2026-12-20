@@ -6,6 +6,11 @@
 
 ## Repository publication
 
+- [x] Public GitHub repository verified: https://github.com/seshank02/frigga-code0-product-management-assessment
+- [x] Default branch: `main`.
+- [x] Latest verified README commit: `80c9e95f78ea867c7f110d8832f8a29c8e334dfc` (repository tree and 11 text files were read back successfully).
+- [x] Six report Markdown files and supporting README, status, sources, diagrams and validation log are committed.
+
 - [x] Public repository created: https://github.com/seshank02/frigga-code0-product-management-assessment
 - [x] ChatGPT Codex Connector installed for account seshank02.
 - [x] Repository-specific access selected.
